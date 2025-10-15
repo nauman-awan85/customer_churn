@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Muhammad%20Nauman/Desktop/customer_churn/mlruns/811224290719069431/fc89d5457a804853841c1f49118f5397/artifacts
+end_time: 1760453036988
+entry_point_name: ''
+experiment_id: '811224290719069431'
+lifecycle_stage: active
+run_id: fc89d5457a804853841c1f49118f5397
+run_name: Decision Tree
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760453036692
+status: 3
+tags: []
+user_id: Muhammad Nauman

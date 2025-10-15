@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Muhammad%20Nauman/Desktop/customer_churn/mlruns/855693663146861802/569ae08fab4c4489871f76c8c5be0f63/artifacts
+end_time: 1760564972575
+entry_point_name: ''
+experiment_id: '855693663146861802'
+lifecycle_stage: active
+run_id: 569ae08fab4c4489871f76c8c5be0f63
+run_name: Logistic Regression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760564972129
+status: 3
+tags: []
+user_id: Muhammad Nauman

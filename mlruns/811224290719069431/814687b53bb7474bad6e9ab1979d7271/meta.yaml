@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Muhammad%20Nauman/Desktop/customer_churn/mlruns/811224290719069431/814687b53bb7474bad6e9ab1979d7271/artifacts
+end_time: 1760453037238
+entry_point_name: ''
+experiment_id: '811224290719069431'
+lifecycle_stage: active
+run_id: 814687b53bb7474bad6e9ab1979d7271
+run_name: Gradient Boosting
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760453037017
+status: 3
+tags: []
+user_id: Muhammad Nauman

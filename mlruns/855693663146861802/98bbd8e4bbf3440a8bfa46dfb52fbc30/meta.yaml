@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Muhammad%20Nauman/Desktop/customer_churn/mlruns/855693663146861802/98bbd8e4bbf3440a8bfa46dfb52fbc30/artifacts
+end_time: 1760565421836
+entry_point_name: ''
+experiment_id: '855693663146861802'
+lifecycle_stage: active
+run_id: 98bbd8e4bbf3440a8bfa46dfb52fbc30
+run_name: Knn
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760565421536
+status: 3
+tags: []
+user_id: Muhammad Nauman

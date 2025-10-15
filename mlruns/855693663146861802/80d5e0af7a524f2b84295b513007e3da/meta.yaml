@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Muhammad%20Nauman/Desktop/customer_churn/mlruns/855693663146861802/80d5e0af7a524f2b84295b513007e3da/artifacts
+end_time: 1760565423586
+entry_point_name: ''
+experiment_id: '855693663146861802'
+lifecycle_stage: active
+run_id: 80d5e0af7a524f2b84295b513007e3da
+run_name: Random Forest
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760565423247
+status: 3
+tags: []
+user_id: Muhammad Nauman

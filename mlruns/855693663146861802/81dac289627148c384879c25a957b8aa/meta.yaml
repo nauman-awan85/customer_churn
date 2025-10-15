@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Muhammad%20Nauman/Desktop/customer_churn/mlruns/855693663146861802/81dac289627148c384879c25a957b8aa/artifacts
+end_time: 1760564974627
+entry_point_name: ''
+experiment_id: '855693663146861802'
+lifecycle_stage: active
+run_id: 81dac289627148c384879c25a957b8aa
+run_name: Svm
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760564974161
+status: 3
+tags: []
+user_id: Muhammad Nauman

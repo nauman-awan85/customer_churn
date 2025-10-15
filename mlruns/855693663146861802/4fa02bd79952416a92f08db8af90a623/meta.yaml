@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Muhammad%20Nauman/Desktop/customer_churn/mlruns/855693663146861802/4fa02bd79952416a92f08db8af90a623/artifacts
+end_time: 1760565422003
+entry_point_name: ''
+experiment_id: '855693663146861802'
+lifecycle_stage: active
+run_id: 4fa02bd79952416a92f08db8af90a623
+run_name: Linear Regression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760565421862
+status: 3
+tags: []
+user_id: Muhammad Nauman

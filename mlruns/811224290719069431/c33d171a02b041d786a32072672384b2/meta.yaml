@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Muhammad%20Nauman/Desktop/customer_churn/mlruns/811224290719069431/c33d171a02b041d786a32072672384b2/artifacts
+end_time: 1760453038679
+entry_point_name: ''
+experiment_id: '811224290719069431'
+lifecycle_stage: active
+run_id: c33d171a02b041d786a32072672384b2
+run_name: Neural Network
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760453038387
+status: 3
+tags: []
+user_id: Muhammad Nauman
